@@ -1,0 +1,133 @@
+Wed Jan 02 1985 00:00:00       41 macb r/rrw-r--r-- 0        0        4945     /bcab
+Mon Apr 08 2024 13:08:20    22416 ma.. r/rrwxr-xr-x 0        0        70       /rc-status
+Fri Apr 12 2024 14:42:56   133376 m... r/rrwxr-xr-x 0        0        334      /.apk.c49197e6e5d98f07e32ca010e6a56c0ca6b00573228d4676 (deleted-realloc)
+                           133376 m... r/rrwxr-xr-x 0        0        334      /kmod
+Tue Nov 19 2024 18:05:41    14248 ma.. r/rrwxr-xr-x 0        0        270      /uniso
+Tue Aug 05 2025 23:44:32   808712 m... r/rrwxr-xr-x 0        0        23       /busybox
+                            14248 m... r/r--s--x--x 0        0        310      /bbsuid
+Wed Nov 12 2025 03:01:18       12 macb l/lrwxrwxrwx 0        0        100      /lzop -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        101      /makemime -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        103      /mkdir -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        106      /mknod -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        108      /mktemp -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        111      /more -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        113      /mountpoint -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        114      /mpstat -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        115      /mv -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        117      /netstat -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        118      /nice -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        120      /pidof -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        121      /ping -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        122      /ping6 -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        123      /pipe_progress -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        126      /printenv -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        127      /ps -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        128      /pwd -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        131      /reformime -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        132      /rev -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        133      /rm -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        134      /rmdir -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        137      /run-parts -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        138      /sed -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        140      /setpriv -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        141      /setserial -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        144      /sleep -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        145      /stat -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        146      /stty -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        151      /sync -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        154      /tar -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        155      /touch -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        156      /true -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        160      /uname -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        161      /usleep -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        163      /watch -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        165      /zcat -> /bin/busybox
+                           808712 ..cb r/rrwxr-xr-x 0        0        23       /busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        26       /sh -> /bin/busybox
+                            14248 ..cb r/rrwxr-xr-x 0        0        270      /uniso
+                               12 macb l/lrwxrwxrwx 0        0        29       /arch -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        31       /ash -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        32       /base64 -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        33       /bbconfig -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        36       /cat -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        37       /chattr -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        38       /chgrp -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        39       /chmod -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        40       /chown -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        41       /cp -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        42       /date -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        43       /dd -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        45       /df -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        46       /dmesg -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        47       /dnsdomainname -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        48       /dumpkmap -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        49       /echo -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        50       /egrep -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        51       /false -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        52       /fatattr -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        54       /fdflush -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        56       /fgrep -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        60       /fsync -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        61       /getopt -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        63       /grep -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        64       /gunzip -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        65       /gzip -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        67       /hostname -> /bin/busybox
+                            22416 ..cb r/rrwxr-xr-x 0        0        70       /rc-status
+                               12 macb l/lrwxrwxrwx 0        0        76       /ionice -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        77       /iostat -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        80       /ipcalc -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        86       /kbd_mode -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        87       /kill -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        89       /link -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        90       /linux32 -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        91       /linux64 -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        92       /ln -> /bin/busybox
+                               12 m.cb l/lrwxrwxrwx 0        0        94       /login -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        97       /ls -> /bin/busybox
+                               12 macb l/lrwxrwxrwx 0        0        98       /lsattr -> /bin/busybox
+Wed Nov 12 2025 03:01:19    14248 ..cb r/r--s--x--x 0        0        310      /bbsuid
+Wed Nov 12 2025 03:01:20        4 m.cb l/lrwxrwxrwx 0        0        332      /depmod -> kmod
+                                4 macb l/lrwxrwxrwx 0        0        333      /insmod -> kmod
+                           133376 ..cb r/rrwxr-xr-x 0        0        334      /.apk.c49197e6e5d98f07e32ca010e6a56c0ca6b00573228d4676 (deleted-realloc)
+                           133376 ..cb r/rrwxr-xr-x 0        0        334      /kmod
+                                4 macb l/lrwxrwxrwx 0        0        335      /.apk.2b003913d909c4cd699af40877d5a9bd75e3208ef567b13e -> kmod (deleted-realloc)
+                                4 macb l/lrwxrwxrwx 0        0        335      /lsmod -> kmod
+                                4 m.cb l/lrwxrwxrwx 0        0        336      /modinfo -> kmod
+                                4 m.cb l/lrwxrwxrwx 0        0        337      /modprobe -> kmod
+                                4 macb l/lrwxrwxrwx 0        0        338      /rmmod -> kmod
+Wed Nov 12 2025 03:01:25       11 m.cb l/lrwxrwxrwx 0        0        112      /mount -> /bin/bbsuid
+                               11 macb l/lrwxrwxrwx 0        0        147      /su -> /bin/bbsuid
+                               11 m.cb l/lrwxrwxrwx 0        0        159      /umount -> /bin/bbsuid
+                                4 .a.. l/lrwxrwxrwx 0        0        332      /depmod -> kmod
+                           133376 .a.. r/rrwxr-xr-x 0        0        334      /.apk.c49197e6e5d98f07e32ca010e6a56c0ca6b00573228d4676 (deleted-realloc)
+                           133376 .a.. r/rrwxr-xr-x 0        0        334      /kmod
+Wed Nov 12 2025 03:01:28        4 .a.. l/lrwxrwxrwx 0        0        337      /modprobe -> kmod
+                               12 .a.. l/lrwxrwxrwx 0        0        61       /getopt -> /bin/busybox
+Wed Nov 12 2025 03:01:29        4 .a.. l/lrwxrwxrwx 0        0        336      /modinfo -> kmod
+                               12 .a.. l/lrwxrwxrwx 0        0        65       /gzip -> /bin/busybox
+Wed Nov 12 2025 03:01:32       12 .a.. l/lrwxrwxrwx 0        0        145      /stat -> /bin/busybox
+Tue Dec 02 2025 03:41:00       12 .a.. l/lrwxrwxrwx 0        0        103      /mkdir -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        108      /mktemp -> /bin/busybox
+                               11 .a.. l/lrwxrwxrwx 0        0        112      /mount -> /bin/bbsuid
+                               12 .a.. l/lrwxrwxrwx 0        0        133      /rm -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        134      /rmdir -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        137      /run-parts -> /bin/busybox
+                               11 .a.. l/lrwxrwxrwx 0        0        159      /umount -> /bin/bbsuid
+                           808712 .a.. r/rrwxr-xr-x 0        0        23       /busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        26       /sh -> /bin/busybox
+                            14248 .a.. r/r--s--x--x 0        0        310      /bbsuid
+                               12 .a.. l/lrwxrwxrwx 0        0        38       /chgrp -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        39       /chmod -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        41       /cp -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        46       /dmesg -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        63       /grep -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        67       /hostname -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        92       /ln -> /bin/busybox
+Tue Dec 02 2025 03:41:01       12 .a.. l/lrwxrwxrwx 0        0        115      /mv -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        144      /sleep -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        36       /cat -> /bin/busybox
+Tue Dec 02 2025 03:41:15       12 .a.. l/lrwxrwxrwx 0        0        94       /login -> /bin/busybox
+Tue Dec 02 2025 03:42:13       12 .a.. l/lrwxrwxrwx 0        0        138      /sed -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        151      /sync -> /bin/busybox
+                               12 .a.. l/lrwxrwxrwx 0        0        160      /uname -> /bin/busybox
