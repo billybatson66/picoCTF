@@ -17,7 +17,7 @@ aircrack-ng -w /home/billybatson/Documents/billy/CTFs/Word_List/rockyou.txt wpa-
 ```
 
 <p align ="center">
-    <img src= "../WPAing_out/assets/step1.png" />
+    <img src= "../WPAing_Out/assets/step1.png" />
 </p>
 
 We get the flag `mickeymouse`, we'll wrap it in the flag format and then put it in flag.txt.
@@ -27,7 +27,7 @@ echo "academy{mickeymouse}" > flag.txt
 ```
 
 <p align ="center">
-    <img src= "../Wpaing_out/assets/step2.png" />
+    <img src= "../WPAing_Out/assets/step2.png" />
 </p>
 
 
