@@ -18,7 +18,7 @@ unzip mobpsycho.apk -d mobpsycho_extracted/
 ```
 
 <p align ="center">
-    <img src= "../Mob_psycho/assets/step1.png" />
+    <img src="../Mob_psycho/assets/step1.png?v=2" />
 </p>
 
 If you look around the folders, you'll find out that there are too much to inspect, so we'll try to look around all of these directories with 1 command:
